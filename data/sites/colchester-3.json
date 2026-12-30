@@ -1,16 +1,16 @@
 {
-   "site": "Colchester 3",
-   "start": "mid 3rd CE",
-   "end": "late 4th CE",
-   "latitude": "51.89523900434095",
-   "longitude": "0.8893345264047127",
-   "status": "Certain",
-   "location": "England, Essex, Colchester, Sheepen Farm",
-   "tags": "",
-   "description": "A square temple outside the temenos of Colchester 2. Lewis (1966) suggests a chronology ranging from the mid 3rd CE to the later 4th CE.",
-   "bibliography": [
-      "Crummy, P. “The Temples of Roman Colchester.” Temples, Churches and Religion in Roman Brritain, 77, 1980, 272–74.",
-      "Hull, M. R. In Roman Colchester, 259 ff. Society of Antiquaries, 1958.",
-      "Lewis. Temples in Roman Britain, 1966."
-   ]
+  "start": "mid 3rd CE",
+  "bibliography": [
+    "Crummy, P. “The Temples of Roman Colchester.” Temples, Churches and Religion in Roman Brritain, 77, 1980, 272–74.",
+    "Hull, M. R. In Roman Colchester, 259 ff. Society of Antiquaries, 1958.",
+    "Lewis. Temples in Roman Britain, 1966."
+  ],
+  "site": "Colchester 3",
+  "latitude": "51.89613907844947",
+  "longitude": "0.887136175219239",
+  "status": "Certain",
+  "location": "England, Essex, Colchester, Sheepen Farm",
+  "tags": "",
+  "end": "late 4th CE",
+  "description": "A square temple outside the temenos of Colchester 2. Lewis (1966) suggests a chronology ranging from the mid 3rd CE to the later 4th CE."
 }
